@@ -1,7 +1,7 @@
-# relay-demo
+# wallet-service
 
 A deliberately tiny Python service used as the **target repository** for the
-[Relay](https://github.com/moeezahmadkhan/relay) multi-agent pipeline.
+[Relay](https://github.com/moeezahmadkhan/relay-demo) multi-agent pipeline.
 
 It contains one helper, `parse_amount`, with a real (if small) bug and a test
 suite that already encodes the correct behaviour. Relay's agents — Planner,
